@@ -172,7 +172,7 @@ Implementation and exploration of classification algorithms.
 ## Connect With Me
 
 - GitHub: https://github.com/dibakarsarkerakash
-- LinkedIn: [https://www.linkedin.com/in/dibakar-sarker-akash-46268238b/](https://www.linkedin.com/in/dibakarsarkerakash/)
+- LinkedIn: https://www.linkedin.com/in/dibakarsarkerakash
 - Email: dibakarsarkerakash@gmail.com
 
 ---
